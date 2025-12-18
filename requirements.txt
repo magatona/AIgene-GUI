@@ -73,3 +73,4 @@ types-PyYAML>=6.0.0               # PyYAML 型定義
 # === 図解生成（オプション） ===
 # Mermaid図解は外部ツールに依存するため、Pythonライブラリは不要
 # PlantUML図解も同様
+requests-oauthlib>=1.3.1
