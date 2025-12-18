@@ -39,6 +39,8 @@ try:
     from src.config import WordPressConfig
     from src.utils.affiliate_helper import generate_ai_affiliate_recommendations, AffiliateRecommendation, AffiliateSelection
     from src.utils.social_content_generator import SocialContentGenerator
+    from src.marketing.marketing_assistant import MarketingAssistant
+    from src.publishers.sns_publisher import SNSPublisher
     from dotenv import load_dotenv
     from src.generators.gemini.gemini_article_generator import GeminiArticleGenerator
 
@@ -128,6 +130,10 @@ class MultiSourceWordPressFlow:
         self.social_generator: Optional[SocialContentGenerator] = None
         self.social_outputs: Optional[Dict[str, str]] = None
 
+        # マーケティング支援とSNS投稿の初期化
+        self.marketing_assistant = MarketingAssistant()
+        self.sns_publisher = SNSPublisher()
+
         logger.info(
             "Multi-source WordPress flow ready (provider: %s, blog: %s)",
             self.provider,
@@ -161,6 +167,45 @@ class MultiSourceWordPressFlow:
             post_status=post_status,
             blog_type=self.blog_type
         )
+
+    def _share_to_sns(self, title: str, content: str, post_url: str, price: int = 0):
+        """SNSへ記事をシェアする（自動マーケティング）"""
+        enable_sns = os.getenv('ENABLE_SNS_AUTO_POST', 'true').lower() in {'1', 'true', 'yes'}
+
+        if not enable_sns:
+            logger.info("SNS自動投稿は無効化されています")
+            return
+
+        if not self.sns_publisher or not self.sns_publisher.is_configured:
+            logger.warning("SNS Publisher is not configured. Skipping SNS post.")
+            return
+
+        logger.info("🚀 SNSへの自動投稿プロセスを開始...")
+
+        try:
+            # マーケティングコピーの生成
+            marketing_result = self.marketing_assistant.generate_marketing_assistance(
+                content=content,
+                title=title,
+                price=price,
+                platform="wordpress"
+            )
+
+            # Twitter用のコンテンツを取得
+            twitter_content = next((c for c in marketing_result.social_media_content if c.platform == 'twitter'), None)
+
+            if twitter_content:
+                # ハッシュタグを付与
+                hashtags = " ".join(twitter_content.hashtags)
+                post_text = f"{twitter_content.post_text}\n\n{hashtags}\n\n{post_url}"
+
+                # 投稿実行
+                self.sns_publisher.post_text(post_text)
+            else:
+                logger.warning("Twitter用のコンテンツが生成されませんでした")
+
+        except Exception as e:
+            logger.error(f"SNSシェア中にエラー: {e}", exc_info=True)
 
     def _add_disclaimer_link(self, content: str) -> str:
         """記事の最後に免責事項リンクを追加（デフォルトで無効化）"""
@@ -1241,7 +1286,12 @@ AI技術は日々進歩しており、私たちの生活やビジネスに大き
                     print(f"   - Post ID: {post_result['id']}")
                     print(f"   - Status: draft")
                     post_url = post_result.get('link') or post_result.get('guid', {}).get('rendered')
+
+                    # ソーシャルアセット生成
                     self._generate_social_assets(result.title, final_content, optimized_metadata['slug'], post_url)
+
+                    # SNS自動投稿
+                    self._share_to_sns(result.title, final_content, post_url)
                 else:
                     print(f"❌ WordPress投稿に失敗しました")
             else:
@@ -1477,7 +1527,13 @@ AI技術は日々進歩しており、私たちの生活やビジネスに大き
                 self.last_post_id = post_result['id']
                 logger.info("WordPress draft created successfully: ID %s", post_result['id'])
                 post_url = post_result.get('link') or post_result.get('guid', {}).get('rendered')
+
+                # ソーシャルアセット生成
                 self._generate_social_assets(result.title, final_content, optimized_metadata['slug'], post_url)
+
+                # SNS自動投稿
+                self._share_to_sns(result.title, final_content, post_url)
+
                 return True
             else:
                 logger.error("WordPress draft creation failed")
