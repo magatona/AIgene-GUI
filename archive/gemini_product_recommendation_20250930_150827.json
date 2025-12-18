@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "content": "# 商品推薦\n\n## 1位: 最新AIスマートフォン\n\n**価格**: ¥89,800\n\n**主な特徴**:\n- 最先端のAI技術を搭載し、快適な操作性を実現\n- 高度な音声認識と自然言語処理によるアシスタ",
+  "query": "最新のAIスマートフォン",
+  "category": "smartphones",
+  "metadata": {
+    "original_length": 103,
+    "generation_time": 21.57478404045105,
+    "model_used": "gemini-2.5-pro",
+    "enhancements": [],
+    "mcp_enhanced": false
+  },
+  "original_result": {
+    "success": true,
+    "content": "# 商品推薦\n\n## 1位: 最新AIスマートフォン\n\n**価格**: ¥89,800\n\n**主な特徴**:\n- 最先端のAI技術を搭載し、快適な操作性を実現\n- 高度な音声認識と自然言語処理によるアシスタ",
+    "search_results": [
+      {
+        "title": "最新AIスマートフォン",
+        "description": "最先端のAI技術を搭載したスマートフォン。音声認識、画像処理、自然言語処理が可能。",
+        "price": "¥89,800",
+        "url": "https://example.com/product1",
+        "source": "tech_store"
+      },
+      {
+        "title": "AIスピーカー Pro",
+        "description": "高音質なAIスピーカー。音楽再生、天気予報、ニュース配信に対応。",
+        "price": "¥12,800",
+        "url": "https://example.com/product2",
+        "source": "audio_store"
+      },
+      {
+        "title": "スマートホームハブ",
+        "description": "家電製品を一元管理するAIハブ。照明、エアコン、セキュリティシステムを制御。",
+        "price": "¥19,800",
+        "url": "https://example.com/product3",
+        "source": "home_store"
+      }
+    ],
+    "query": "最新のAIスマートフォン",
+    "category": "smartphones",
+    "model_used": "gemini-2.5-pro"
+  }
+}

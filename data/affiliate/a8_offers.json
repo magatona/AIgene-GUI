@@ -1,0 +1,239 @@
+{
+  "offers": [
+    {
+      "name": "無料で使える高品質なフリー素材サイト R-FREE",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+B0IUAQ+5RSU+5YJRM",
+      "blog_types": ["ai", "lifestyle", "all"],
+      "provider": "direct",
+      "keywords": [
+        "フリー素材",
+        "商用利用",
+        "写真素材",
+        "イラスト素材",
+        "動画素材",
+        "ブログ画像",
+        "noteデザイン"
+      ],
+      "tags": ["design", "marketing", "content"],
+      "blurb": "AI記事やnoteにも使いやすい高解像度の写真・イラスト・動画を、商用利用フリーで提供する素材サイトです。",
+      "bullets": [
+        "会員登録不要で素早くダウンロード可能",
+        "カテゴリ検索とタグで欲しい素材がすぐ見つかる",
+        "クレジット不要の商用利用OKで記事制作がはかどる"
+      ],
+      "image_title": "R-FREE Free Stock Library",
+      "image_prompt": "modern photo of a designer choosing stock images on a laptop, bright workspace, natural light, creative tools around",
+      "cta": "R-FREEの素材を今すぐチェックする"
+    },
+    {
+      "name": "議事録作成の手間を大幅削減するAI文字起こしツール Notta",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+AXJO9U+5988+5YJRM",
+      "blog_types": ["ai", "lifestyle", "gaming"],
+      "provider": "direct",
+      "keywords": [
+        "議事録",
+        "文字起こし",
+        "AI音声認識",
+        "オンラインミーティング",
+        "Zoom録音",
+        "Teams連携",
+        "生産性向上"
+      ],
+      "tags": ["productivity", "ai", "business"],
+      "blurb": "会議音声を高精度に文字起こしし、自動要約まで対応するクラウド型AI議事録サービス。リモートワークの議事録作成を効率化します。",
+      "bullets": [
+        "Zoom・Teams・Google Meetと連携してワンクリック録音",
+        "140以上の言語に対応し海外ミーティングも安心",
+        "自動要約とキーワード抽出でレポート作成を時短"
+      ],
+      "image_title": "Notta AI Transcription Dashboard",
+      "image_prompt": "professional scene of a remote worker using AI transcription software on a laptop, meeting screen in the background, clean UI",
+      "cta": "NottaのAI議事録を試してみる"
+    },
+    {
+      "name": "1日15分で学べるAI英語レッスン Gymglish",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+BG04SQ+5GFO+5YJRM",
+      "blog_types": ["ai", "lifestyle", "all"],
+      "provider": "direct",
+      "keywords": [
+        "英語学習",
+        "オンライン英会話",
+        "AIレッスン",
+        "語学",
+        "Gymglish",
+        "英語習慣"
+      ],
+      "tags": ["education", "language"],
+      "blurb": "日替わりストーリーとAI分析で学ぶオンライン英語レッスン。1日15分で楽しみながら英語力アップ。",
+      "bullets": [
+        "AIが弱点を解析して翌日のレッスンに反映",
+        "物語形式のメールレッスンで飽きずに継続",
+        "無料トライアルで学習レベルの診断レポートを提供"
+      ],
+      "image_title": "Gymglish AI English Lesson",
+      "image_prompt": "illustration of a learner studying English with a laptop, colorful interface, AI assistant bubble, cozy desk scene",
+      "cta": "Gymglishの無料体験に申し込む"
+    },
+    {
+      "name": "Languise AI翻訳・校正・要約ツール",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+BLD0GY+5L4K+5YJRM",
+      "blog_types": ["ai", "lifestyle", "premium", "all"],
+      "provider": "direct",
+      "keywords": [
+        "AI翻訳",
+        "文章校正",
+        "要約ツール",
+        "ドキュメント編集",
+        "資料翻訳"
+      ],
+      "tags": ["productivity", "writing"],
+      "blurb": "PDFやWordファイルを丸ごとAIが翻訳・校正・要約。専門資料でも迅速にクオリティアップできるクラウドツール。",
+      "bullets": [
+        "ファイルをアップロードするだけで翻訳・校正・要約を一括処理",
+        "専門用語や固有名詞を自動で学習し、精度を継続改善",
+        "複数ユーザーでの共同編集に対応し、チーム作業を効率化"
+      ],
+      "image_title": "Languise AI Document Tool",
+      "image_prompt": "modern workspace with a laptop showing AI translation dashboard, multilingual documents, sleek design",
+      "cta": "LanguiseのAI翻訳を体験する"
+    },
+    {
+      "name": "文賢（ぶんけん）文章作成アドバイスツール",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+B5VQQQ+3Q2O+HYFLU",
+      "blog_types": ["ai", "lifestyle", "premium", "all"],
+      "provider": "direct",
+      "keywords": [
+        "文章校正",
+        "読みやすさ",
+        "ライティング支援",
+        "ブログ添削",
+        "文賢"
+      ],
+      "tags": ["writing", "marketing"],
+      "blurb": "読みやすさチェックや言い換え提案で文章力を底上げ。ブログやメールの品質を一気に高めるライティング支援ツール。",
+      "bullets": [
+        "冗長表現や敬語の誤りを瞬時にチェック",
+        "ターゲットに合わせた文章トーンの提案が可能",
+        "チームで共有できるカスタム校正ルールを設定"
+      ],
+      "image_title": "Bunken Writing Assistant",
+      "image_prompt": "editor writing on laptop with AI assistant highlighting text suggestions, cozy office",
+      "cta": "文賢で文章をもっと読みやすくする"
+    },
+    {
+      "name": "PLAUD NOTE AIボイスレコーダー",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+B89HXM+5J4W+5YRHE",
+      "blog_types": ["ai", "gaming", "lifestyle", "all"],
+      "provider": "direct",
+      "keywords": [
+        "ボイスレコーダー",
+        "AI文字起こし",
+        "会議録音",
+        "メモ整理",
+        "PLAUD NOTE"
+      ],
+      "tags": ["productivity", "hardware"],
+      "blurb": "6か月で世界5万ユーザー突破。録音・書き起こし・要約までワンタッチで完結するAIボイスレコーダー。",
+      "bullets": [
+        "録音から文字起こし・要約までクラウドで自動処理",
+        "ポケットサイズで会議や取材の携行に便利",
+        "アプリ連携で録音の検索・整理もスムーズ"
+      ],
+      "image_title": "PLAUD NOTE AI Recorder",
+      "image_prompt": "sleek portable voice recorder on desk, waveform on smartphone app, professional setting",
+      "cta": "PLAUD NOTEで会議メモを自動化する"
+    },
+    {
+      "name": "Sunday Nine オンラインAI恋活・婚活",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+BBU3KA+5PIC+5YJRM",
+      "blog_types": ["lifestyle", "premium", "all"],
+      "provider": "direct",
+      "keywords": [
+        "AIマッチング",
+        "オンライン婚活",
+        "恋活サポート",
+        "Sunday Nine",
+        "AI恋活"
+      ],
+      "tags": ["relationship", "ai"],
+      "blurb": "AIコンシェルジュとアドバイザーが相性の良い相手を提案。忙しくてもオンラインで効率的に恋活・婚活が進められるサービス。",
+      "bullets": [
+        "AIがプロフィールや希望条件を分析して最適な相手候補を提示",
+        "オンライン面談で専任アドバイザーが活動計画をサポート",
+        "メッセージ添削やデートアドバイスなどフォロー体制も充実"
+      ],
+      "image_title": "Sunday Nine AI Dating Concierge",
+      "image_prompt": "stylish couple chatting online with AI assistant interface, warm romantic colors",
+      "cta": "Sunday NineのAI恋活サポートを試してみる"
+    },
+    {
+      "name": "RingConn AIスマートリング",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+B7O1K2+5QLS+BWVTE",
+      "blog_types": ["lifestyle", "gaming", "all"],
+      "provider": "direct",
+      "keywords": [
+        "スマートリング",
+        "睡眠トラッカー",
+        "健康デバイス",
+        "RingConn",
+        "AI睡眠解析"
+      ],
+      "tags": ["wellness", "hardware"],
+      "blurb": "AIが睡眠・ストレス・活動量を記録し、生活リズムを整えるスマートリング。睡眠投資を始めたい人向けの新しいウェアラブル。",
+      "bullets": [
+        "心拍・体温・血中酸素などを24時間モニタリング",
+        "AIが睡眠の質を分析し、改善ポイントとアドバイスを提示",
+        "指輪型で軽量、防水仕様のため1日中ストレスなく着用できる"
+      ],
+      "image_title": "RingConn Sleep Tracking Ring",
+      "image_prompt": "close-up of smart ring on finger with sleep analytics displayed on smartphone, night mode colors",
+      "cta": "RingConnで睡眠データを可視化する"
+    },
+    {
+      "name": "オンライン英語添削サービス アイディー",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+B149WI+2KSK+5YZ76",
+      "blog_types": ["ai", "premium", "all"],
+      "provider": "direct",
+      "keywords": [
+        "英語添削",
+        "英文チェック",
+        "英作文フィードバック",
+        "英語学習",
+        "オンライン添削"
+      ],
+      "tags": ["education", "writing"],
+      "blurb": "ネイティブ講師とAIが連携して英文を添削。ビジネスメールから留学エッセイまで、読みやすく伝わる英語表現にブラッシュアップ。",
+      "bullets": [
+        "AIが文法・表現の癖を解析し、改善点を分かりやすく提示",
+        "提出から最短24時間で添削結果が届き、継続学習に最適",
+        "専門分野に応じた校正スタイルを選べるので用途に合わせて使える"
+      ],
+      "image_title": "Ai Dee Online English Review",
+      "image_prompt": "student reviewing corrected English document on laptop with AI suggestions, bright study space",
+      "cta": "アイディーで英文表現を磨く"
+    },
+    {
+      "name": "Aiarty Image Enhancer 画像高画質化AIツール",
+      "link": "https://px.a8.net/svt/ejp?a8mat=45G89F+AZXFGQ+428G+HWPVM",
+      "blog_types": ["ai", "lifestyle", "gaming", "all"],
+      "provider": "direct",
+      "keywords": [
+        "画像高画質化",
+        "アップスケーリング",
+        "AI補正",
+        "ノイズ除去",
+        "写真編集"
+      ],
+      "tags": ["creative", "productivity"],
+      "blurb": "低解像度の写真やイラストをAIが自動補正。ノイズ除去・彩度調整・アップスケーリングをワンクリックで行える画像向上ツール。",
+      "bullets": [
+        "最大4倍のアップスケーリングと細部補完を高品質に実行",
+        "ポートレート、プロダクト、イラストなど用途別プリセットを搭載",
+        "Webアプリなのでインストール不要、ドラッグ＆ドロップで作業完了"
+      ],
+      "image_title": "Aiarty Image Enhancement",
+      "image_prompt": "before and after comparison of an enhanced photo on computer screen, vibrant colors, creative workspace",
+      "cta": "Aiartyで画像を高画質に変換する"
+    }
+  ]
+}

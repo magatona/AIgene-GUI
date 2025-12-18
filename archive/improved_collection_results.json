@@ -1,0 +1,254 @@
+{
+  "reddit": [
+    {
+      "title": "GPT-5 AMA with OpenAI’s Sam Altman and some of the GPT-5 team",
+      "content": "Ask us anything about GPT-5, but don’t ask us about GPT-6 (yet).\n\nParticipating in the AMA: \n\n* sam altman — ceo ([u/samaltman](https://www.reddit.com/user/samaltman/))\n* Yann Dubois — ([u/yann-openai](https://www.reddit.com/user/yann-opena",
+      "score": 1821,
+      "comments": 5983,
+      "url": "https://reddit.com/r/ChatGPT/comments/1mkae1l/gpt5_ama_with_openais_sam_altman_and_some_of_the/",
+      "subreddit": "ChatGPT",
+      "created": "2025-08-08T05:01:28",
+      "source": "reddit"
+    },
+    {
+      "title": "OAI researcher tweets out blog from quantum physics researcher acknowledging that for the first time he used  AI (GPT-5 Thinking) in “a key technical step” to p",
+      "content": "",
+      "score": 470,
+      "comments": 97,
+      "url": "https://reddit.com/r/singularity/comments/1nswhei/oai_researcher_tweets_out_blog_from_quantum/",
+      "subreddit": "singularity",
+      "created": "2025-09-29T03:58:56",
+      "source": "reddit"
+    },
+    {
+      "title": "AMA with the Codex Team",
+      "content": "Ask us anything about Codex, our coding agent that executes end-to-end tasks for you—in your terminal or IDE, on the web, or ChatGPT iOS app. We've just shipped a bunch of upgrades, including a new model—gpt-5-codex, that's further optimize",
+      "score": 167,
+      "comments": 296,
+      "url": "https://reddit.com/r/OpenAI/comments/1nhust6/ama_with_the_codex_team/",
+      "subreddit": "OpenAI",
+      "created": "2025-09-16T04:01:33",
+      "source": "reddit"
+    },
+    {
+      "title": "Walmart CEO wants 'everybody to make it to the other side' and the retail giant will keep headcount flat for now even as AI changes every job | Fortune",
+      "content": "",
+      "score": 146,
+      "comments": 18,
+      "url": "https://reddit.com/r/artificial/comments/1ntk5kg/walmart_ceo_wants_everybody_to_make_it_to_the/",
+      "subreddit": "artificial",
+      "created": "2025-09-29T23:53:53",
+      "source": "reddit"
+    }
+  ],
+  "hackernews": [
+    {
+      "title": "Claude Sonnet 4.5",
+      "content": "System card: <a href=\"https:&#x2F;&#x2F;assets.anthropic.com&#x2F;m&#x2F;12f214efcc2f457a&#x2F;original&#x2F;Claude-Sonnet-4-5-System-Card.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.anthropic.com&#x2F;m&#x2F;12f214efcc2f457a&#x2F;original",
+      "score": 1165,
+      "comments": 597,
+      "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+      "created": "2025-09-30T01:52:59",
+      "source": "hackernews"
+    },
+    {
+      "title": "Claude Code 2.0",
+      "content": "",
+      "score": 586,
+      "comments": 224,
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
+      "created": "2025-09-30T02:12:13",
+      "source": "hackernews"
+    },
+    {
+      "title": "California governor signs AI transparency bill into law",
+      "content": "<a href=\"https:&#x2F;&#x2F;sb53.info&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;sb53.info&#x2F;</a>",
+      "score": 249,
+      "comments": 150,
+      "url": "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/",
+      "created": "2025-09-30T05:33:14",
+      "source": "hackernews"
+    },
+    {
+      "title": "ML on Apple ][+",
+      "content": "",
+      "score": 104,
+      "comments": 22,
+      "url": "https://mdcramer.github.io/apple-2-blog/k-means/",
+      "created": "2025-09-30T01:12:30",
+      "source": "hackernews"
+    },
+    {
+      "title": "FAA decides it trusts Boeing enough to certify safety of its own planes again",
+      "content": "",
+      "score": 100,
+      "comments": 45,
+      "url": "https://www.theregister.com/2025/09/29/faa_decides_it_trusts_boeing/",
+      "created": "2025-09-30T08:56:31",
+      "source": "hackernews"
+    },
+    {
+      "title": "John Jumper: AI is revolutionizing scientific discovery [video]",
+      "content": "",
+      "score": 80,
+      "comments": 50,
+      "url": "https://www.youtube.com/watch?v=2Yguz5U-Nic",
+      "created": "2025-09-30T00:20:11",
+      "source": "hackernews"
+    },
+    {
+      "title": "Sandboxing AI agents at the kernel level",
+      "content": "",
+      "score": 76,
+      "comments": 21,
+      "url": "https://www.greptile.com/blog/sandboxing-agents-at-the-kernel-level",
+      "created": "2025-09-30T01:40:05",
+      "source": "hackernews"
+    },
+    {
+      "title": "How the Brain Balances Excitation and Inhibition",
+      "content": "",
+      "score": 71,
+      "comments": 4,
+      "url": "https://www.quantamagazine.org/how-the-brain-balances-excitation-and-inhibition-20250929/",
+      "created": "2025-09-30T00:40:30",
+      "source": "hackernews"
+    },
+    {
+      "title": "iRobot Founder: Don't Believe the AI and Robotics Hype",
+      "content": "",
+      "score": 58,
+      "comments": 23,
+      "url": "https://crazystupidtech.com/2025/09/29/irobot-founder-dont-believe-the-ai-robotics-hype/",
+      "created": "2025-09-30T05:19:08",
+      "source": "hackernews"
+    }
+  ],
+  "github": [
+    {
+      "title": "apple/container",
+      "content": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
+      "score": 20616,
+      "language": "Swift",
+      "url": "https://github.com/apple/container",
+      "created": "2025-05-30T21:26:05Z",
+      "updated": "2025-09-30T02:29:05Z",
+      "source": "github"
+    },
+    {
+      "title": "going-doer/Paper2Code",
+      "content": "Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning",
+      "score": 3400,
+      "language": "Python",
+      "url": "https://github.com/going-doer/Paper2Code",
+      "created": "2025-04-25T07:58:12Z",
+      "updated": "2025-09-30T04:02:56Z",
+      "source": "github"
+    },
+    {
+      "title": "jennyzzt/dgm",
+      "content": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+      "score": 1675,
+      "language": "Python",
+      "url": "https://github.com/jennyzzt/dgm",
+      "created": "2025-05-23T14:25:57Z",
+      "updated": "2025-09-29T21:26:51Z",
+      "source": "github"
+    },
+    {
+      "title": "SakanaAI/continuous-thought-machines",
+      "content": "Continuous Thought Machines, because thought takes time and reasoning is a process.",
+      "score": 1307,
+      "language": "Python",
+      "url": "https://github.com/SakanaAI/continuous-thought-machines",
+      "created": "2025-05-11T01:05:52Z",
+      "updated": "2025-09-29T22:28:14Z",
+      "source": "github"
+    },
+    {
+      "title": "ccheshirecat/flint",
+      "content": "Lightweight tool for managing linux virtual machines",
+      "score": 1050,
+      "language": "TypeScript",
+      "url": "https://github.com/ccheshirecat/flint",
+      "created": "2025-09-06T22:27:48Z",
+      "updated": "2025-09-30T02:42:36Z",
+      "source": "github"
+    }
+  ],
+  "rss": [
+    {
+      "title": "Improving support with every interaction at OpenAI",
+      "content": "Learn how OpenAI uses AI to enhance support, cutting response times, improving quality, and scaling to meet hypergrowth.",
+      "url": "https://openai.com/index/openai-support-model",
+      "published": "2025-09-29T13:30:00",
+      "source": "rss",
+      "feed_title": "OpenAI News"
+    },
+    {
+      "title": "Google’s “G” gets a brighter look.",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleG_Social.max-600x600.format-webp.webp\" />Ten years ago, we introduced Google’s signature four-color G to match the new look and feel of our logo. The design upd",
+      "url": "https://blog.google/inside-google/company-announcements/gradient-g-logo-design/",
+      "published": "2025-09-29T01:00:00",
+      "source": "rss",
+      "feed_title": "AI"
+    },
+    {
+      "title": "7 Python Decorator Tricks to Write Cleaner Code",
+      "content": "Usually shrouded in mystery at first glance, Python decorators are, at their core, functions wrapped around other functions to provide extra functionality without altering the key logic in the function being \"decorated\".",
+      "url": "https://machinelearningmastery.com/7-python-decorator-tricks-to-write-cleaner-code/",
+      "published": "2025-09-29T13:19:14",
+      "source": "rss",
+      "feed_title": "MachineLearningMastery.com"
+    },
+    {
+      "title": "California Governor Newsom signs landmark AI safety bill SB 53",
+      "content": "SB 53 requires large AI labs – including OpenAI, Anthropic, Meta, and Google DeepMind – to be transparent about safety protocols. It also ensures whistleblower protections for employees at those companies.",
+      "url": "https://techcrunch.com/2025/09/29/california-governor-newsom-signs-landmark-ai-safety-bill-sb-53/",
+      "published": "2025-09-29T21:57:03",
+      "source": "rss",
+      "feed_title": "AI News & Artificial Intelligence | TechCrunch"
+    }
+  ],
+  "summary": {
+    "focus": "ai",
+    "total_items": 22,
+    "sources_count": {
+      "reddit": 4,
+      "hackernews": 9,
+      "github": 5,
+      "rss": 4
+    },
+    "top_keywords": [
+      [
+        "ai",
+        13
+      ],
+      [
+        "gpt",
+        2
+      ],
+      [
+        "claude",
+        2
+      ],
+      [
+        "openai",
+        2
+      ],
+      [
+        "machine_learning",
+        1
+      ],
+      [
+        "robotics",
+        1
+      ]
+    ],
+    "insights": [
+      "Keyword momentum: AI(13), GPT models(2), Claude(2), OpenAI(2), Machine learning(1)",
+      "Reddit sources: 4",
+      "GitHub repos: 5"
+    ]
+  }
+}

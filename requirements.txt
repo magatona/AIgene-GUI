@@ -1,0 +1,75 @@
+# AIgene - AI記事自動生成システム
+# 必要なライブラリとその依存関係
+
+# === AI/ML関連 ===
+google-generativeai>=0.8.0        # Gemini API
+google-genai>=0.3.0               # Gemini 画像生成 API
+openai>=1.0.0                     # OpenAI GPT API
+anthropic>=0.25.0                 # Claude API
+
+# === Web関連 ===
+# === 画像処理・検索 ===
+Pillow>=10.0.0                     # 画像処理
+requests>=2.31.0                  # HTTP リクエスト
+beautifulsoup4>=4.12.0            # HTMLパースィング
+lxml>=4.9.0                       # XMLパーサー
+urllib3>=2.0.0                    # HTTP ライブラリ
+
+# === データ処理 ===
+pandas>=2.0.0                     # データ分析
+numpy>=1.24.0                     # 数値計算
+
+# === 設定・環境変数 ===
+python-dotenv>=1.0.0              # .env ファイル管理
+pydantic>=2.0.0                   # 型安全な設定管理
+PyYAML>=6.0.0                     # YAML設定ファイル
+
+# === スケジューリング ===
+schedule>=1.2.0                   # タスクスケジューラー
+
+# === Markdown・テキスト処理 ===
+markdown>=3.5.0                   # Markdown処理
+bleach>=6.0.0                     # HTMLサニタイゼーション
+feedparser>=6.0.0                 # RSS/Atomフィード解析
+python-dateutil>=2.8.0           # 日付解析
+
+# === WordPress投稿用 ===
+python-wordpress-xmlrpc>=2.3      # WordPress XML-RPC
+
+# === セキュリティ ===
+cryptography>=41.0.0              # 暗号化機能
+
+# === ログ・監視 ===
+colorlog>=6.7.0                   # カラーログ出力
+
+# === 非同期処理・HTTP ===
+httpx==0.25.2                     # anthropicとの互換性のためにバージョンを固定
+aiohttp>=3.8.0                    # 非同期HTTPクライアント
+aiofiles>=23.1.0                  # 非同期ファイル操作
+
+# === MCP（Model Context Protocol）===
+# mcp>=1.0.0                       # MCPライブラリ（利用可能時）
+# 注意: MCPライブラリは開発中のため、mock実装を使用
+tqdm>=4.65.0                      # プログレスバー
+rich>=13.0.0                      # リッチテキスト出力
+
+# === GUI・監視関連 ===
+matplotlib>=3.7.0                 # グラフ描画
+tkinter                           # GUI（標準ライブラリ）
+
+# === 開発・テスト用 ===
+pytest>=7.4.0                     # テストフレームワーク
+pytest-cov>=4.1.0                 # カバレッジ測定
+pytest-asyncio>=0.21.0            # 非同期テスト
+black>=23.0.0                     # コードフォーマッター
+flake8>=6.0.0                     # コード品質チェック
+isort>=5.12.0                     # インポート整理
+
+# === 型チェック ===
+mypy>=1.5.0                       # 静的型チェック
+types-requests>=2.31.0            # requests 型定義
+types-PyYAML>=6.0.0               # PyYAML 型定義
+
+# === 図解生成（オプション） ===
+# Mermaid図解は外部ツールに依存するため、Pythonライブラリは不要
+# PlantUML図解も同様
